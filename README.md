@@ -9,3 +9,9 @@ Basic Programming
 Problem Solving
 Teamwork
 Communication
+
+Project
+Agricultural Price Tracker
+
+Contact
+Email: nhbk0810@gmail.com
